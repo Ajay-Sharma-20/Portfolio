@@ -3,9 +3,11 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { 
   SiReact, SiMongodb, SiNodedotjs, SiExpress, 
   SiTailwindcss, SiHtml5, SiJavascript, 
-  SiMysql, SiDocker, SiGit, SiPython 
+  SiMysql, SiDocker, SiGit, SiPython,
+  SiPhp, SiLaravel, SiDotnet, SiEjs
 } from 'react-icons/si';
 import { FaJava, FaCss3Alt } from 'react-icons/fa';
+import { MdPayment, MdApi } from 'react-icons/md';
 
 
 function Skills() {
@@ -97,6 +99,48 @@ function Skills() {
       category: "Frontend",
       icon: <SiHtml5 className="text-orange-500 text-3xl" />,
       title: "Semantic markup and modern styling foundations for web standards."
+    },
+    {
+      id: 13,
+      name: "PHP",
+      category: "Backend",
+      icon: <SiPhp className="text-indigo-500 text-3xl" />,
+      title: "Server-side scripting for dynamic web applications, MVC backends, and REST APIs."
+    },
+    {
+      id: 14,
+      name: "Laravel",
+      category: "Backend",
+      icon: <SiLaravel className="text-red-600 text-3xl" />,
+      title: "Full-featured PHP framework for clean routing, Eloquent ORM, and secure APIs."
+    },
+    {
+      id: 15,
+      name: ".NET",
+      category: "Backend",
+      icon: <SiDotnet className="text-purple-600 text-3xl" />,
+      title: "Enterprise-grade backend development with structured APIs and web services."
+    },
+    {
+      id: 16,
+      name: "EJS",
+      category: "Frontend",
+      icon: <SiEjs className="text-amber-700 text-3xl" />,
+      title: "Embedded JavaScript templating for server-rendered dynamic HTML views."
+    },
+    {
+      id: 17,
+      name: "Payment Gateway Integration",
+      category: "Backend",
+      icon: <MdPayment className="text-emerald-600 text-3xl" />,
+      title: "End-to-end checkout flows, webhook verification, and secure payment processing."
+    },
+    {
+      id: 18,
+      name: "API Integration",
+      category: "Backend",
+      icon: <MdApi className="text-sky-500 text-3xl" />,
+      title: "Connecting third-party REST APIs, authentication flows, and external services."
     }
   ];
 
